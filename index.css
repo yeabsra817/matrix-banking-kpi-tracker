@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Force global light design system mapping for slate colors */
+  --color-slate-950: #F8F9FC; /* Global App & Layout Background */
+  --color-slate-900: #ffffff; /* Card and Main Panel Background */
+  --color-slate-850: #f1f5f9; /* Alert background / Soft inner block bg */
+  --color-slate-800: #e2e8f0; /* Default subtle borders */
+  --color-slate-700: #cbd5e1; /* Hover borders */
+  --color-slate-600: #94a3b8; /* Placeholder borders */
+  
+  --color-slate-500: #6B7280; /* Muted Secondary Text */
+  --color-slate-400: #4B5563; /* Medium Text */
+  --color-slate-300: #374151; /* Dark Gray Text */
+  --color-slate-200: #1F2937; /* Strong Dark Text */
+  --color-slate-100: #111827; /* Primary Brand Text */
+  --color-slate-50: #0B0F19;  /* Jet Black Primary Text */
+
+  --color-yellow-500: #F5B700; /* Primary Yellow Accents */
+  --color-yellow-400: #E0A600; /* Hover state for primary yellow */
+
+  /* Specific Banking Status Mappings */
+  --color-green-400: #22C55E; /* Success indicator */
+  --color-yellow-600: #F59E0B; /* Pending / Warning indicator */
+  --color-red-400: #EF4444; /* Alert / Error indicator */
+}
+
+body {
+  background-color: #F8F9FC;
+  color: #111827;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Enforce Roboto Mono for all metrics and numbers to guarantee professional density */
+.kpi-number, .font-mono {
+  font-family: var(--font-mono) !important;
+}
+
+/* Smart override rule to transform text-white into primary brand text (#111827) inside light elements */
+#sa-dashboard .text-white:not(button):not(a):not(.bg-yellow-500):not(.text-black),
+#bank-admin-dashboard .text-white:not(button):not(a):not(.bg-yellow-500):not(.text-black),
+#district-dashboard .text-white:not(button):not(a):not(.bg-yellow-500):not(.text-black),
+#bm-dashboard .text-white:not(button):not(a):not(.bg-yellow-500):not(.text-black),
+#staff-dashboard .text-white:not(button):not(a):not(.bg-yellow-500):not(.text-black),
+#auth-container .text-white:not(button):not(a):not(.bg-yellow-500):not(.text-black),
+#landing-container .text-white:not(button):not(a):not(.bg-yellow-500):not(.text-black) {
+  color: #111827 !important;
+}
+
+/* Ensure typed texts in fields inside dashboards and portal remain readable and dark */
+#sa-dashboard input, #sa-dashboard select, #sa-dashboard textarea,
+#bank-admin-dashboard input, #bank-admin-dashboard select, #bank-admin-dashboard textarea,
+#district-dashboard input, #district-dashboard select, #district-dashboard textarea,
+#bm-dashboard input, #bm-dashboard select, #bm-dashboard textarea,
+#staff-dashboard input, #staff-dashboard select, #staff-dashboard textarea,
+#auth-container input, #auth-container select, #auth-container textarea {
+  color: #111827 !important;
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+#sa-dashboard input::placeholder,
+#bank-admin-dashboard input::placeholder,
+#district-dashboard input::placeholder,
+#bm-dashboard input::placeholder,
+#staff-dashboard input::placeholder,
+#auth-container input::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Ensure dropdown options remain readable */
+#sa-dashboard select option,
+#bank-admin-dashboard select option,
+#district-dashboard select option,
+#bm-dashboard select option,
+#staff-dashboard select option,
+#auth-container select option {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+}
