@@ -1,0 +1,589 @@
+{
+  "banks": [
+    {
+      "id": "bank-cbe",
+      "name": "Commercial Bank of Ethiopia",
+      "code": "CBE",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "bank-boa",
+      "name": "Bank of Abyssinia",
+      "code": "BOA",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "bank-1782305546783",
+      "name": "Matrix",
+      "code": "MRX",
+      "createdAt": "2026-06-24T12:52:26.783Z"
+    }
+  ],
+  "branches": [
+    {
+      "id": "branch-cbe-bole",
+      "bankId": "bank-cbe",
+      "name": "Bole Branch",
+      "code": "0010",
+      "district": "Addis Ababa East",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "branch-cbe-finfinnee",
+      "bankId": "bank-cbe",
+      "name": "Finfinnee Branch",
+      "code": "0020",
+      "district": "Addis Ababa East",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "branch-boa-main",
+      "bankId": "bank-boa",
+      "name": "BOA Main Branch",
+      "code": "1010",
+      "district": "Bole District",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "branch-1782305886561",
+      "bankId": "bank-1782305546783",
+      "name": "Merab merkato",
+      "code": "1146",
+      "district": "Addis ababa",
+      "createdAt": "2026-06-24T12:58:06.561Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-sa",
+      "bankId": null,
+      "username": "developer",
+      "email": "yeabsra45@gmail.com",
+      "name": "Developer",
+      "role": "Super Admin",
+      "status": "active",
+      "mustChangePassword": false,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "user-cbe-admin",
+      "bankId": "bank-cbe",
+      "username": "cbe_admin",
+      "email": "cbeadmin@cbe.com.et",
+      "name": "CBE Bank Admin",
+      "role": "Bank Admin",
+      "status": "active",
+      "mustChangePassword": true,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "user-cbe-dm",
+      "bankId": "bank-cbe",
+      "username": "cbe_dm",
+      "email": "cbedm@cbe.com.et",
+      "name": "Abebe Desta (DM)",
+      "role": "District Manager",
+      "district": "Addis Ababa East",
+      "status": "active",
+      "mustChangePassword": true,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "user-cbe-bm",
+      "bankId": "bank-cbe",
+      "username": "bole_bm",
+      "email": "bole_bm@cbe.com.et",
+      "name": "Selamawit Kebede (BM)",
+      "role": "Branch Manager",
+      "branchId": "branch-cbe-bole",
+      "status": "active",
+      "mustChangePassword": true,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "user-bole-csm",
+      "bankId": "bank-cbe",
+      "username": "bole_csm",
+      "email": "bole_csm@cbe.com.et",
+      "name": "Dawit Alene",
+      "role": "CSM",
+      "branchId": "branch-cbe-bole",
+      "status": "active",
+      "mustChangePassword": true,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "user-bole-crm",
+      "bankId": "bank-cbe",
+      "username": "bole_crm",
+      "email": "bole_crm@cbe.com.et",
+      "name": "Hana Belay",
+      "role": "CRM",
+      "branchId": "branch-cbe-bole",
+      "status": "active",
+      "mustChangePassword": true,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "user-bole-cashier",
+      "bankId": "bank-cbe",
+      "username": "bole_cashier",
+      "email": "bole_cashier@cbe.com.et",
+      "name": "Tariku Jene",
+      "role": "Cashier",
+      "branchId": "branch-cbe-bole",
+      "status": "active",
+      "mustChangePassword": true,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "user-1782305781863",
+      "bankId": "bank-1782305546783",
+      "username": "tsb001",
+      "email": "tsb001@matrixbank.com",
+      "name": "Mikiyas Akne",
+      "role": "District Manager",
+      "district": "Addis ababa",
+      "status": "active",
+      "mustChangePassword": false,
+      "createdAt": "2026-06-24T12:56:21.863Z"
+    }
+  ],
+  "passwords": {
+    "user-sa": "c46b336a5fdd28fcc6f9b0cb36f6c500b749f18827d01d66223e6cd10d67c6c2",
+    "user-cbe-admin": "4dc27c29fe414a0f9e113ce743d1ea7fee1fd6cd7ea5756561bb70cce8cd3065",
+    "user-cbe-dm": "4dc27c29fe414a0f9e113ce743d1ea7fee1fd6cd7ea5756561bb70cce8cd3065",
+    "user-cbe-bm": "4dc27c29fe414a0f9e113ce743d1ea7fee1fd6cd7ea5756561bb70cce8cd3065",
+    "user-bole-csm": "4dc27c29fe414a0f9e113ce743d1ea7fee1fd6cd7ea5756561bb70cce8cd3065",
+    "user-bole-crm": "4dc27c29fe414a0f9e113ce743d1ea7fee1fd6cd7ea5756561bb70cce8cd3065",
+    "user-bole-cashier": "4dc27c29fe414a0f9e113ce743d1ea7fee1fd6cd7ea5756561bb70cce8cd3065",
+    "user-1782305781863": "c46b336a5fdd28fcc6f9b0cb36f6c500b749f18827d01d66223e6cd10d67c6c2"
+  },
+  "kpiConfigs": [
+    {
+      "bankId": null,
+      "name": "Mobile Banking",
+      "description": "Number of active mobile banking subscriptions registered.",
+      "category": "Mobile Banking",
+      "type": "Both",
+      "unit": "Count",
+      "isCustom": false,
+      "id": "kpi-default-1",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "bankId": null,
+      "name": "Card Banking",
+      "description": "Number of debit/credit cards issued and activated.",
+      "category": "Card Banking",
+      "type": "Both",
+      "unit": "Count",
+      "isCustom": false,
+      "id": "kpi-default-2",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "bankId": null,
+      "name": "QR Banking",
+      "description": "Number of merchant QR codes deployed and active.",
+      "category": "QR Banking",
+      "type": "Both",
+      "unit": "Count",
+      "isCustom": false,
+      "id": "kpi-default-3",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "bankId": null,
+      "name": "Deposit (Conventional)",
+      "description": "Total conventional deposit balance generated in ETB.",
+      "category": "Deposit",
+      "type": "Conventional",
+      "unit": "Amount (ETB)",
+      "isCustom": false,
+      "id": "kpi-default-4",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "bankId": null,
+      "name": "Deposit (IFB)",
+      "description": "Total Interest-Free Banking deposit balance in ETB.",
+      "category": "Deposit",
+      "type": "IFB",
+      "unit": "Amount (ETB)",
+      "isCustom": false,
+      "id": "kpi-default-5",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "bankId": null,
+      "name": "Account (Conventional)",
+      "description": "Number of new conventional accounts opened.",
+      "category": "Account",
+      "type": "Conventional",
+      "unit": "Count",
+      "isCustom": false,
+      "id": "kpi-default-6",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "bankId": null,
+      "name": "Account (IFB)",
+      "description": "Number of new Interest-Free Banking (IFB) accounts opened.",
+      "category": "Account",
+      "type": "IFB",
+      "unit": "Count",
+      "isCustom": false,
+      "id": "kpi-default-7",
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    }
+  ],
+  "branchTargets": [
+    {
+      "id": "bt-1",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-1",
+      "year": 2026,
+      "annualTarget": 1200,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "bt-2",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-2",
+      "year": 2026,
+      "annualTarget": 600,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "bt-3",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-4",
+      "year": 2026,
+      "annualTarget": 15000000,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    }
+  ],
+  "staffTargets": [
+    {
+      "id": "st-bt-1-user-bole-csm",
+      "staffId": "user-bole-csm",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-1",
+      "year": 2026,
+      "targetValue": 500,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "st-bt-1-user-bole-crm",
+      "staffId": "user-bole-crm",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-1",
+      "year": 2026,
+      "targetValue": 400,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "st-bt-1-user-bole-cashier",
+      "staffId": "user-bole-cashier",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-1",
+      "year": 2026,
+      "targetValue": 300,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "st-bt-2-user-bole-csm",
+      "staffId": "user-bole-csm",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-2",
+      "year": 2026,
+      "targetValue": 300,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "st-bt-2-user-bole-crm",
+      "staffId": "user-bole-crm",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-2",
+      "year": 2026,
+      "targetValue": 200,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "st-bt-2-user-bole-cashier",
+      "staffId": "user-bole-cashier",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-2",
+      "year": 2026,
+      "targetValue": 100,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "st-bt-3-user-bole-csm",
+      "staffId": "user-bole-csm",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-4",
+      "year": 2026,
+      "targetValue": 6000000,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "st-bt-3-user-bole-crm",
+      "staffId": "user-bole-crm",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-4",
+      "year": 2026,
+      "targetValue": 6000000,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    },
+    {
+      "id": "st-bt-3-user-bole-cashier",
+      "staffId": "user-bole-cashier",
+      "branchId": "branch-cbe-bole",
+      "kpiId": "kpi-default-4",
+      "year": 2026,
+      "targetValue": 3000000,
+      "createdAt": "2026-06-24T12:45:43.680Z"
+    }
+  ],
+  "kpiSubmissions": [
+    {
+      "staffId": "user-bole-csm",
+      "staffName": "Dawit Alene",
+      "staffRole": "CSM",
+      "branchId": "branch-cbe-bole",
+      "bankId": "bank-cbe",
+      "date": "2026-06-20",
+      "kpiId": "kpi-default-1",
+      "value": 12,
+      "status": "approved",
+      "approvedBy": "user-cbe-bm",
+      "approvedAt": "2026-06-24T12:45:43.681Z",
+      "notes": "Excellent day, high customer onboarding.",
+      "id": "sub-init-1",
+      "createdAt": "2026-06-24T12:45:43.681Z"
+    },
+    {
+      "staffId": "user-bole-csm",
+      "staffName": "Dawit Alene",
+      "staffRole": "CSM",
+      "branchId": "branch-cbe-bole",
+      "bankId": "bank-cbe",
+      "date": "2026-06-21",
+      "kpiId": "kpi-default-1",
+      "value": 15,
+      "status": "approved",
+      "approvedBy": "user-cbe-bm",
+      "approvedAt": "2026-06-24T12:45:43.681Z",
+      "id": "sub-init-2",
+      "createdAt": "2026-06-24T12:45:43.681Z"
+    },
+    {
+      "staffId": "user-bole-crm",
+      "staffName": "Hana Belay",
+      "staffRole": "CRM",
+      "branchId": "branch-cbe-bole",
+      "bankId": "bank-cbe",
+      "date": "2026-06-20",
+      "kpiId": "kpi-default-2",
+      "value": 8,
+      "status": "approved",
+      "approvedBy": "user-cbe-bm",
+      "approvedAt": "2026-06-24T12:45:43.681Z",
+      "id": "sub-init-3",
+      "createdAt": "2026-06-24T12:45:43.681Z"
+    },
+    {
+      "staffId": "user-bole-cashier",
+      "staffName": "Tariku Jene",
+      "staffRole": "Cashier",
+      "branchId": "branch-cbe-bole",
+      "bankId": "bank-cbe",
+      "date": "2026-06-21",
+      "kpiId": "kpi-default-4",
+      "value": 450000,
+      "status": "approved",
+      "approvedBy": "user-cbe-bm",
+      "approvedAt": "2026-06-24T12:45:43.681Z",
+      "id": "sub-init-4",
+      "createdAt": "2026-06-24T12:45:43.681Z"
+    },
+    {
+      "staffId": "user-bole-csm",
+      "staffName": "Dawit Alene",
+      "staffRole": "CSM",
+      "branchId": "branch-cbe-bole",
+      "bankId": "bank-cbe",
+      "date": "2026-06-23",
+      "kpiId": "kpi-default-1",
+      "value": 20,
+      "status": "pending",
+      "approvedBy": null,
+      "approvedAt": null,
+      "notes": "Large corporate registration.",
+      "id": "sub-init-5",
+      "createdAt": "2026-06-24T12:45:43.681Z"
+    },
+    {
+      "staffId": "user-bole-crm",
+      "staffName": "Hana Belay",
+      "staffRole": "CRM",
+      "branchId": "branch-cbe-bole",
+      "bankId": "bank-cbe",
+      "date": "2026-06-23",
+      "kpiId": "kpi-default-4",
+      "value": 600000,
+      "status": "pending",
+      "approvedBy": null,
+      "approvedAt": null,
+      "notes": "SME term deposit opened.",
+      "id": "sub-init-6",
+      "createdAt": "2026-06-24T12:45:43.681Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1782305886561-98gk5js2x",
+      "userId": "user-1782305781863",
+      "userName": "Mikiyas Akne",
+      "userRole": "District Manager",
+      "bankId": "bank-1782305546783",
+      "action": "BRANCH_CREATED",
+      "details": "Registered branch Merab merkato (1146) in Addis ababa",
+      "timestamp": "2026-06-24T12:58:06.561Z"
+    },
+    {
+      "id": "log-1782305829131-89v5ytww3",
+      "userId": "user-1782305781863",
+      "userName": "Mikiyas Akne",
+      "userRole": "District Manager",
+      "bankId": "bank-1782305546783",
+      "action": "LOGIN_SUCCESS",
+      "details": "Successfully logged in. Role: District Manager",
+      "timestamp": "2026-06-24T12:57:09.131Z"
+    },
+    {
+      "id": "log-1782305828932-johzydpv9",
+      "userId": "user-1782305781863",
+      "userName": "Mikiyas Akne",
+      "userRole": "District Manager",
+      "bankId": "bank-1782305546783",
+      "action": "PASSWORD_CHANGED",
+      "details": "Successfully changed account password.",
+      "timestamp": "2026-06-24T12:57:08.932Z"
+    },
+    {
+      "id": "log-1782305815851-esaotb799",
+      "userId": "user-1782305781863",
+      "userName": "Mikiyas Akne",
+      "userRole": "District Manager",
+      "bankId": "bank-1782305546783",
+      "action": "LOGIN_SUCCESS",
+      "details": "Successfully logged in. Role: District Manager",
+      "timestamp": "2026-06-24T12:56:55.851Z"
+    },
+    {
+      "id": "log-1782305781863-gyi7ksieg",
+      "userId": "user-sa",
+      "userName": "Yeabsra Super Admin",
+      "userRole": "Super Admin",
+      "bankId": "bank-1782305546783",
+      "action": "USER_CREATED",
+      "details": "Created user account: Mikiyas Akne (District Manager)",
+      "timestamp": "2026-06-24T12:56:21.863Z"
+    },
+    {
+      "id": "log-1782305546783-nb17mniec",
+      "userId": "user-sa",
+      "userName": "Yeabsra Super Admin",
+      "userRole": "Super Admin",
+      "bankId": null,
+      "action": "BANK_CREATED",
+      "details": "Registered bank: Matrix (MRX)",
+      "timestamp": "2026-06-24T12:52:26.783Z"
+    },
+    {
+      "id": "log-1782305384779-7nac1bhf5",
+      "userId": "user-sa",
+      "userName": "Yeabsra Super Admin",
+      "userRole": "Super Admin",
+      "bankId": null,
+      "action": "LOGIN_SUCCESS",
+      "details": "Successfully logged in. Role: Super Admin",
+      "timestamp": "2026-06-24T12:49:44.779Z"
+    },
+    {
+      "id": "log-1782305258919-vij1csnpl",
+      "userId": "user-sa",
+      "userName": "Yeabsra Super Admin",
+      "userRole": "Super Admin",
+      "bankId": null,
+      "action": "LOGIN_SUCCESS",
+      "details": "Successfully logged in. Role: Super Admin",
+      "timestamp": "2026-06-24T12:47:38.919Z"
+    },
+    {
+      "id": "log-1782305233214-3eniq07jd",
+      "userId": "user-sa",
+      "userName": "Yeabsra Super Admin",
+      "userRole": "Super Admin",
+      "bankId": null,
+      "action": "LOGIN_SUCCESS",
+      "details": "Successfully logged in. Role: Super Admin",
+      "timestamp": "2026-06-24T12:47:13.214Z"
+    },
+    {
+      "id": "log-1782305205552-2hf62cnr8",
+      "userId": "user-sa",
+      "userName": "Yeabsra Super Admin",
+      "userRole": "Super Admin",
+      "bankId": null,
+      "action": "LOGIN_SUCCESS",
+      "details": "Successfully logged in. Role: Super Admin",
+      "timestamp": "2026-06-24T12:46:45.552Z"
+    },
+    {
+      "id": "log-1",
+      "userId": "user-sa",
+      "userName": "Yeabsra Super Admin",
+      "userRole": "Super Admin",
+      "bankId": null,
+      "action": "SYSTEM_STARTUP",
+      "details": "Matrix KPI Tracker database system seeded with initial multi-tenant configuration.",
+      "timestamp": "2026-06-24T12:45:43.681Z"
+    }
+  ],
+  "notifications": [],
+  "landingPage": {
+    "slogan": "Measure Performance. Drive Growth. Achieve Excellence.",
+    "heroTitle": "Matrix Modern Banking KPI Tracker",
+    "heroSub": "The modern, zero-error enterprise SaaS KPI management and cascading target system for commercial banks and microfinance institutions.",
+    "features": [
+      {
+        "id": "feat-1",
+        "title": "Target Cascading Engine",
+        "desc": "Cascade annual branch targets down to individual staff members with math verification. Support Daily, Weekly, Monthly, and Annual frequencies.",
+        "icon": "Target"
+      },
+      {
+        "id": "feat-2",
+        "title": "Zero-Trust Multi-Tenant Architecture",
+        "desc": "Robust, complete data isolation with unique Bank Codes and Branch Codes. No cross-bank leakage ever.",
+        "icon": "ShieldAlert"
+      },
+      {
+        "id": "feat-3",
+        "title": "Real-Time Approvals Workflow",
+        "desc": "Staff submit daily KPI achievements directly, and branch managers approve or reject them to update rankings instantly.",
+        "icon": "TrendingUp"
+      },
+      {
+        "id": "feat-4",
+        "title": "Intuitive Multi-Role Dashboards",
+        "desc": "Tailored insights for Super Admins, Bank Admins, District Managers, Branch Managers, and frontline CSMs, Cashiers, or Officers.",
+        "icon": "LayoutDashboard"
+      }
+    ]
+  }
+}

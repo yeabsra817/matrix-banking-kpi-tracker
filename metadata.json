@@ -1,0 +1,6 @@
+{
+  "name": "Matrix Modern Banking KPI Tracker",
+  "description": "A production-grade, multi-tenant KPI tracking SaaS for banks and MFIs featuring role-based dashboards, secure JWT authentication, and target cascading calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
